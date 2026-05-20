@@ -243,6 +243,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ## 📬 Contact
 
 **Vediomax Project Maintainer**
-- GitHub: [yourusername](https://github.com/yourusername)
-- Email: support@vediomax.com
-- Project Link: [https://github.com/yourusername/vediomax](https://github.com/yourusername/vediomax)
+- GitHub: [MuskaanSultana](https://github.com/muskaanSultana)
+- Email: muskaan.sultana2002@gmail.com
+- Project Link: [https://github.com/muskaansultana/vediomax](https://github.com/muskaansultana/vediomax)
